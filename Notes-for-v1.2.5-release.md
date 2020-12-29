@@ -4,9 +4,9 @@ It's 2.5 years since the last release. We plan to release a new version for `vue
 ## Prerequisites/tasks:
 ⏳Processing
 Merge PR：
-1 add comments about polyfill scripts. (#451)
-2 fix eslint error. (#452)
-3 Update README.md. (#314，#392)
++ 1 add comments about polyfill scripts. (#451)
++ 2 fix eslint error. (#452)
++ 3 Update README.md. (#314，#392)
 
 
 ## Pending tasks
